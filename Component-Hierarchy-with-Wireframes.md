@@ -7,7 +7,6 @@
     - ``Footer``
 
 ## NavBar
-
 * ``NavBar``
   - Components:
     - ``UserInfoDropdownContainer`` + ``UserInfoDropdown``
