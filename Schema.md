@@ -69,4 +69,4 @@
 + `user_id` references `users`  
 + `book_id` references `books`
 + index on `[:book_id, :user_id], unique: true`
-+ `current_status` `inclusion: {in: [`read`, `currently reading`, `want to read`]}`
++ `current_status` `inclusion: {in: [read, currently reading, want to read]}`
