@@ -1,41 +1,50 @@
 ```js
 {
   entities: {
-    chirps: {
+    books: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25
-      }
-    },
-    likes: {
-      1: {
-        id: 1,
-        chirp_id: 2,
-        user_id: 11
-      },
-      2: {
-        id: 2,
-        chirp_id: 1,
-        user_id: 11
+        title: "Hunter X Hunter Vol 1",
+        description: "A young man wishes to become a Hunter to find his father, who is also a Hunter",
+        author: "Yoshihiro Togashi",
+        published_date: "11-13-1998",
+        isbn_13: "9781591167532",
+        review_ids: [1,45,6,2,8,5]
       }
     },
     users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      1: {
+        id: 1,
+        username: "Mzril",
+        bookshelves: ["read", "currently reading", "want to read", "dialogue"]
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      2: {
+        id: 2,
+        username: "Tilda",
+        bookshelves: ["read", "currently reading", "want to read", "feel-good"]
       }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        body: "Hunter X Hunter Vol 1 is a great book!"
+        value: 4
+        comment_ids: [1,8]
+      }
+    },
+    bookshelves: {
+      1: {
+        id: 1,
+        user_id: 1
+        title: "read"
+        book_ids: [1,10,100,25]
+      },
+      2: {
+        id: 2,
+        user_id: 1
+        title: "currently reading"
+        book_ids: [2,5,7,3]
+      },
     }
   },
   ui: {
@@ -43,8 +52,9 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    ReviewForm: ["rating cannot be blank"],
+    CommentForm: ["body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
 ```
