@@ -27,7 +27,32 @@
 | `updated_at`         | datetime  | not null                       |
 
 + index on `isbn_13`
-  
+
+## `bookshelves`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ index on `[:user_id]`
++ index on `[:title, :user_id], unique: true`
+
+## `shelvings`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `title`              | string    | not null                       |
+| `user_id`            | integer   | not null, indexed, foreign key |
+| `book_id`            | integer   | not null, indexed, foreign key |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
++ index on `[:user_id]`
++ index on `[:book_id]`
+
 ## `reviews`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
