@@ -3,10 +3,9 @@
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
-| `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed         |
 | `email`           | string    | not null, indexed, unique |
-| `img_url`         | string    | not null                  |             
+| `profile_url`     | string    | not null                  |             
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -15,30 +14,59 @@
 + index on `username, unique: true`
 + index on `session_token, unique: true`
   
-## `chirps`
+## `books`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `body`               | string    | not null                       |
-| `author_id`          | integer   | not null, indexed, foreign key |
+| `title`              | string    | not null                       |
+| `description`        | string    | not null                       |
+| `author`             | string    | not null                       |
+| `isbn_13`            | string    | not null, indexed, unique      |
+| `published_date`     | string    | not null,                      |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ `author_id` references `users`
-+ index on `author_id`
++ index on `isbn_13`
   
-## `likes`
+## `reviews`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
-| `chirp_id`        | integer   | not null, indexed, foreign key |             
+| `book_id`         | integer   | not null, indexed, foreign key |
+| `rating`          | integer   | not null                       | 
+| `body`            | text      |                                |   
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + `user_id` references `users`  
-+ `chirp_id` references `chirps`
-+ index on `[:chirp_id, :user_id], unique: true`
-+ index on `:user_id, unique: true`
++ `book_id` references `books`
++ index on `[:book_id, :user_id], unique: true`
 
-// We don't need a separate index for `chirp_id` because the first index adds it for us.
+## `comments`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `review_id`       | integer   | not null, indexed, foreign key |
+| `body`            | text      |                                |   
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`
++ `review_id` references `books`
+
+## `status`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `book_id`         | integer   | not null, indexed, foreign key |
+| `current_status`  | string    | not null                       |   
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `book_id` references `books`
++ index on `[:book_id, :user_id], unique: true`
++ `current_status` `inclusion: {in: [`read`, `currently reading`, `want to read`]}`
