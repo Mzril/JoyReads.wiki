@@ -87,7 +87,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `book_id`         | integer   | not null, indexed, foreign key |
-| `current_status`  | string    | not null                       |   
+| `current_status`  | string    | not null, default: "Not Read"  |   
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
