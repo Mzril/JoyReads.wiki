@@ -13,7 +13,7 @@
 
 ### `books`
 + `GET /api/books` - returns relevant books (filtered by `data`/`params`) (searchbar)
-+ `GET /api/book/:id` - returns a book and its reviews and number of comments on those reviews
++ `GET /api/book/:id` - returns a book and its reviews and number of comments on those reviews, as well as status to current user
 + `POST /api/books` - creates a book
 + `PATCH /api/books/:id` - edit a book
 
@@ -27,11 +27,14 @@
 + `DELETE /api/book/:book_id/shelvings/:id` - delete shelving if user == current_user
 
 ### `bookshelves`
-
 + `GET /api/bookshelves` - obtains all current user's bookshelves
 + `GET /api/bookshelves/:id` - obtains one bookshelf and the associated user and all books
 + `POST /api/bookshelves` - create shelf
 + `DELETE /api/bookshelves` - delete shelf
+
+### `status`
++ `POST` /api/book/:book_id/status/ - create status when you add a book, default - "Not Read"
++ `PATCH` /api/book/:book_id/status/:id - change the read status
 
 ---
 
