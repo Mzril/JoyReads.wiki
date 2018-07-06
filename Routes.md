@@ -33,8 +33,8 @@
 + `DELETE /api/bookshelves` - delete shelf
 
 ### `status`
-+ `POST` /api/book/:book_id/status/ - create status when you add a book, default - "Not Read"
-+ `PATCH` /api/book/:book_id/status/:id - change the read status
++ `POST /api/book/:book_id/status/` - create status when you add a book, default - "Not Read"
++ `PATCH /api/book/:book_id/status/:id` - change the read status
 
 ---
 
