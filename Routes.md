@@ -3,7 +3,7 @@
 ## API Endpoints
 
 ### `users`
-+ `GET /api/users/ - Friends List
++ `GET /api/users/` - Friends List for current_user
 + `GET /api/users/:user_id` - returns profile info, limited if user != current user.
 + `POST /api/users` - sign up
 
