@@ -38,7 +38,7 @@
 ## Frontend Routes
 + `/login`
 + `/signup`
-+ `/books` - shows current_user's book and the books search bar
++ `/books` - shows current_user's books and the books search bar
 + `/users/:userId` - user profile/ limited if current_user != userId
 + `/books/:bookId` - show a book, limited number of reviews and the review form
 + `/bookshelves/:bookshelfId` - shows a bookshelf and the user association
