@@ -20,6 +20,8 @@
 
 * ``BookshelfContainer`` + ``Bookshelf``
 
+![](https://imgur.com/a/1mbLNun)
+
 * ``BookDetailsContainer`` + ``BookDetails``
 
 ## Session
