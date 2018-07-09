@@ -1,4 +1,4 @@
-# MVP List
+# JoyReads MVP List
 
 JoyReads, a GoodReads clone, is a platform where users can add books to their collection in order to receive recommendations for future readings or share their collections and reviews with other members of the site.
 
