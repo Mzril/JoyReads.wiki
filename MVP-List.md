@@ -38,7 +38,7 @@ JoyReads, a GoodReads clone, is a platform where users can add books to their co
   + Books can now be tagged according to Genre
   + Certain Genres are mutually exclusive (fiction/nonfiction) and others are not
 
-### 8. (Bonus) Booksearch
+### 8. (Bonus) Search Books
   + My Books page renders a search bar, where user can search for books by title, description, isbn_13, review score, and genres  
   + Search Results do not include current_user's already categorized books
 
