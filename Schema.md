@@ -45,7 +45,7 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `title`              | string    | not null                       |
-| `user_id`            | integer   | not null, indexed, foreign key |
+| `bookshelf_id`       | integer   | not null, indexed, foreign key |
 | `book_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
