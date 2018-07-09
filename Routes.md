@@ -20,10 +20,10 @@
 ### `reviews`
 + `POST /api/books/:book_id/reviews` - create review
 + `DELETE /api/books/:book_id/reviews` - delete review
-+ `PATCH /api/books/:book_id/reviews` - edit review
++ `PATCH /api/books/:book_id/reviews/:id` - edit review
 
 ### `shelvings`
-+ `POST /api/book/:book_id/shelvings` - create shelving based on :book_id and current_user.id
++ `POST /api/book/:book_id/shelvings` - create shelving based on :book_id and passed in bookshelf_id
 + `DELETE /api/book/:book_id/shelvings/:id` - delete shelving if user == current_user
 
 ### `bookshelves`
@@ -46,4 +46,4 @@
 + `/books/:bookId` - show a book, limited number of reviews and the review form
 + `/bookshelves/:bookshelfId` - shows a bookshelf and the user association
 + `/bookshelves/` - shows all current_user's bookshelves
-+ `/users/:userId/books/:query_string` - shows books that the user with :userId has not yet added that fits queries
++ `/books/:query_string` - shows books that the current_user has not yet added that fits queries
