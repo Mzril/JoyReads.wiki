@@ -15,18 +15,21 @@
  
 ## Books
 * ``CurrentUserBooksContainer`` + ``CurrentUserBooks``
+  - Route: ``/#/books/`` + ``/#/bookshelves/:id``
+    - State: ``books[:id]``, ``bookshelves[:id]``
 
-* ``BookSearchResultsContainer`` + ``BookSearchResults``
-
-* ``BookshelvesAsideContainer`` + ``BookshelvesAside``
+* ``BookIndexContainer`` + ``BookIndex``
   - Route: ``/#/bookshelves/:id``
     - State: ``bookshelves[:id]``, ``books[:id]``
+
+* ``BookshelvesAsideContainer`` + ``BookshelvesAside``
+  - State: ``bookshelves[:id]``
 
 ![My Books Layout](https://i.imgur.com/7bgUX6O.png)
 
 * ``BookDetailsContainer`` + ``BookDetails``
-  - Route: ``/#/books/:id``
-    - State: ``books[:id]``
+  - Route: ``/#/books/:id``  
+    - State: ``books[:id]``+``reviews[:id]``
 
 ![Book Show Layout](https://i.imgur.com/Pljwt60.png)
 
