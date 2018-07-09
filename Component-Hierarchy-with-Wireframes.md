@@ -20,13 +20,17 @@
 
 * ``BookshelfContainer`` + ``Bookshelf``
 
-![](https://imgur.com/a/1mbLNun)
+![My Books Layout](https://i.imgur.com/7bgUX6O.png)
 
 * ``BookDetailsContainer`` + ``BookDetails``
+
+![Book Show Layout](https://i.imgur.com/Pljwt60.png)
 
 ## Session
 * ``SessionFormContainer`` + ``SessionForm``
   - Route: ``/#/session/new`` + ``/#/users/new``
+
+![Session](https://i.imgur.com/kkHJJgy.png)
 
 ## Footer 
 
