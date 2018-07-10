@@ -16,19 +16,21 @@
       1: {
         id: 1,
         username: "Mzril",
-        bookshelves: ["read", "currently reading", "want to read", "dialogue"]
+        bookshelf_ids: ["1", "2", "3", "7"]
       },
       2: {
         id: 2,
         username: "Tilda",
-        bookshelves: ["read", "currently reading", "want to read", "feel-good"]
+        bookshelf_ids: ["4", "5", "6", "8"]
       }
     },
     reviews: {
       1: {
         id: 1,
-        body: "Hunter X Hunter Vol 1 is a great book!"
-        value: 4
+        body: "Hunter X Hunter Vol 1 is a great book!",
+        user_id: 1,
+        book_id: 1,
+        rating: 4,
         comment_ids: [1,8]
       }
     },
@@ -44,6 +46,20 @@
         user_id: 1
         title: "currently reading"
         book_ids: [2,5,7,3]
+      },
+    },
+    comments: {
+      1: {
+        id: 1,
+        user_id: 2,
+        review_id: 1,
+        body: "I agree"
+      },
+      8: {
+        id: 2,
+        user_id: 2,
+        review_id: 1,
+        title: "This review is nice"
       },
     }
   },
