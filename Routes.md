@@ -12,7 +12,8 @@
 + `DELETE /api/session` - log out
 
 ### `books`
-+ `GET /api/books` - returns relevant books (filtered by `data`/`params`) (searchbar)
++ `GET /api/books` - returns the current_user's books (You never look at all the books)
++ `GET /api/books/search/:query_string` - returns relevant books (filtered by `data`/`params`) (searchbar)
 + `GET /api/book/:id` - returns a book and its reviews and number of comments on those reviews, as well as status to current user
 + `POST /api/books` - creates a book
 + `PATCH /api/books/:id` - edit a book
