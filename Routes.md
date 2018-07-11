@@ -31,7 +31,8 @@
 + `GET /api/bookshelves` - obtains all current user's bookshelves
 + `GET /api/bookshelves/:id` - obtains one bookshelf and the associated user and all books
 + `POST /api/bookshelves` - create shelf
-+ `DELETE /api/bookshelves` - delete shelf
++ `PATCH /api/bookshelves/:id` - update shelf
++ `DELETE /api/bookshelves/:id` - delete shelf
 
 ### `status`
 + `POST /api/book/:book_id/status/` - create status when you add a book, default - "Not Read"
