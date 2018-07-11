@@ -40,6 +40,7 @@
 ---
 
 ## Frontend Routes
++ `/`
 + `/login`
 + `/signup`
 + `/books` - shows current_user's books and the books search bar
