@@ -18,10 +18,10 @@ JoyReads, a GoodReads clone, is a platform where users can add books to their co
   + Aside section that is revealed when a user logs in 
 
 ### 4. Books (07/13/2018, 1.5 Days)
-  + Logged in users can add Books
-  + Books added to shelves
+  + Books have seeds (You wouldn't want any logged in user flooding the DB with fake books)
+  + Books can be added to shelves
   + Books have a show page for more detailed info
-  + Books are seeded (15-25 books for testing)
+  + AWS implementation for book covers
 
 ### 5. Reviews (07/15/2018, 2 days)
   + Users can CRUD reviews
