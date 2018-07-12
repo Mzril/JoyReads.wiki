@@ -5,7 +5,7 @@
 |:------------------|:---------:|:--------------------------|
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, unique          |
-| `profile_url`     | string    | not null                  |             
+| `profile_url`     | string    | optional                  |             
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
