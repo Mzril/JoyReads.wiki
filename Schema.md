@@ -44,7 +44,6 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `title`              | string    | not null                       |
 | `bookshelf_id`       | integer   | not null, indexed, foreign key |
 | `book_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
