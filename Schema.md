@@ -49,8 +49,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on `[:user_id]`
-+ index on `[:book_id]`
++ index on `[:bookshelf_id]`
++ index on `[:book_id, :bookshelf_id]' , unique: true 
 
 ## `reviews`
 | column name       | data type | details                        |
