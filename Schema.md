@@ -21,7 +21,7 @@
 | `title`              | string    | not null                       |
 | `description`        | string    | not null                       |
 | `author`             | string    | not null                       |
-| `isbn_13`            | string    | not null, indexed, unique      |
+| `isbn_13`            | integer   | not null, indexed, unique      |
 | `published_date`     | date      | not null,                      |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
